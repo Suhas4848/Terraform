@@ -2,7 +2,7 @@ resource "aws_instancce" "ec2"{
     ami = "ami-03db9d0d2480429f1"
     instance_type = "t3.micro"
     key_name = "ubantu"
-    vpc_security_group_ids =[ ]
+    vpc_security_group_ids =["sg-0342c970be8133595"]
 
     tags = {
         name = "my_server"
