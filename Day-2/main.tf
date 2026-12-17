@@ -1,4 +1,4 @@
-resource "aws_insrance" "ec2" {
+resource "aws_instance" "ec2" {
     ami = var.ami
     instance_type = var.instance_type
     key_name = var.key_name
