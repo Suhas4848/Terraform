@@ -10,7 +10,7 @@ resource "aws_instance" "ec2" {
     }
      
     tags = {
-        Name = "my_instance"
+        Name = "my_server"
     } 
 
 }
