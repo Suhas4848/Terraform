@@ -35,7 +35,7 @@ resource "aws_instance" "ec2" {
   instance_type          = "t3.micro"
   key_name               = "ubantu"
   vpc_security_group_ids = [aws_security_group.sg.id]
-  user_data              = file("C:\Users\hp\Desktop\terraform\Day-3\userdata.sh")
+  user_data              = file("C:/Users/hp/Desktop/terraform/Day-3/ user_data.sh")
   root_block_device {
     volume_size = 10
     volume_type = "gp3"
