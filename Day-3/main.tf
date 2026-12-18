@@ -4,7 +4,7 @@ data "aws_vpc" "default" {
 resource "aws_security_group" "sg" {
     name = "my-security-group"
     description = "My security group"
-    vpc_id = data.aws_vpc.default.vpc.id
+    vpc_id = data.aws_vpc.default.id
 
     ingress {
         from_port = 22
