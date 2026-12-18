@@ -5,7 +5,7 @@ resource "aws_instance" "ec2"{
     vpc_security_group_ids =["sg-0342c970be8133595"]
 
     tags = {
-        name = "my_server"
+        name = "my_first_instance"
     }
 
 }
