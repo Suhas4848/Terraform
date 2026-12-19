@@ -128,7 +128,7 @@ resource "aws_instance" "Public_ec2" {
   associate_public_ip_address = true
 
   tags = {
-    name = " my_public_instance"
+    Name = " my_public_instance"
   }
 
 }
@@ -141,7 +141,7 @@ resource "aws_instance" "Private_ec2" {
   subnet_id              = aws_subnet.private_subnet.id
 
   tags = {
-    name = " my_Private_instance"
+    Name = " my_Private_instance"
   }
 
 }
