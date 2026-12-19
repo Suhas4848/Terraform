@@ -123,7 +123,7 @@ resource "aws_instance" "Public_ec2" {
   ami                         = "ami-03db9d0d2480429f1"
   instance_type               = "t3.micro"
   vpc_security_group_ids      = [aws_security_group.SG.id]
-  user_data                   = file("C:/Users/hp/Desktop/terraform/Day-4/user_data.sh")
+  user_data                   = file("E:/Terraform/Day-4/user_data.sh")
   subnet_id                   = aws_subnet.public_subnet.id
   associate_public_ip_address = true
 
@@ -137,7 +137,7 @@ resource "aws_instance" "Private_ec2" {
   ami                    = "ami-03db9d0d2480429f1"
   instance_type          = "t3.micro"
   vpc_security_group_ids = [aws_security_group.SG.id]
-  user_data              = file("C:/Users/hp/Desktop/terraform/Day-4/user_data.sh")
+  user_data              = file("E:/Terraform/Day-4/user_data.sh")
   subnet_id              = aws_subnet.private_subnet.id
 
   tags = {
