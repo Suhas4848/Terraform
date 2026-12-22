@@ -69,7 +69,7 @@ resource "aws_launch_template" "lt" {
   key_name               = "ubantu"
   vpc_security_group_ids = [aws_security_group.sg.id]
 
-  user_data = file("E:/Terraform/Day-5/user_data.sh")
+  user_data = file("E:/Terraform/Day-5-alb/user_data.sh")
 
   tags = {
     Name = "web-server"
