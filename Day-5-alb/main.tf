@@ -4,10 +4,15 @@ data "aws_vpc" "default" {
 
 data "aws_subnets" "default" {
   filter {
-    name   = "vpc_id"
+    name   = "vpc-id"
     values = [data.aws_vpc.default.id]
   }
+  filter {
+    name   = "default-for-az"
+    values = ["true"]
+  }
 }
+
 
 resource "aws_security_group" "sg" {
   name        = "alb_sg"
@@ -69,7 +74,7 @@ resource "aws_launch_template" "lt" {
   key_name               = "ubantu"
   vpc_security_group_ids = [aws_security_group.sg.id]
 
-  user_data = file("E:/Terraform/Day-5-alb/user_data.sh")
+  user_data = filebase64("E:/Terraform/Day-5-alb/user_data.sh")
 
   tags = {
     Name = "web-server"
